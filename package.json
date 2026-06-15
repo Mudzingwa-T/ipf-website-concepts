@@ -1,0 +1,20 @@
+{
+  "name": "ipf-website-concepts",
+  "version": "2.0.0",
+  "description": "Investor Protection Fund (IPF) website design concepts — RFQ/IPF/01/2026. Single-file Express server, three switchable design concepts on one link.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "helmet": "^7.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Tech24 Group",
+  "license": "ISC"
+}
